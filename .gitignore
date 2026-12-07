@@ -1,0 +1,12 @@
+﻿# Competition dataset (strictly confidential)
+data/
+
+# Rendered chart binaries (regenerated via notebook 05)
+charts/
+
+# Python virtual environment & Jupyter caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
